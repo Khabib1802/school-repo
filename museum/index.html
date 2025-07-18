@@ -15,7 +15,7 @@
 		<header class="header">
 			<div class="container">
 				<div class="header__row">
-					<a href="#!" class="header__logo">Louvre</a>
+					<a href="#!" class="logo">Louvre</a>
 					<nav class="header__menu">
 						<ul class="header__menu-row">
 							<li class="header__menu-item"><a href="#visiting" class="header__menu-link">Visiting</a></li>
@@ -48,7 +48,7 @@
 							<div class="welcome-slider__pagination ">
 								<div class="welcome-slider__position"><span>01</span><span>|</span><span>05</span></div>
 								<div class="welcome-slider__dots">
-									<button class="welcome-slider__dot active-btn"></button>
+									<button class="welcome-slider__dot welcome-slider--active-btn"></button>
 									<button class="welcome-slider__dot"></button>
 									<button class="welcome-slider__dot"></button>
 									<button class="welcome-slider__dot"></button>
@@ -146,8 +146,46 @@
 				</div>
 			</section>
 			<!-- video section -->
-			<section class="section video-section">
-				<div class="container"></div>
+			<section class="section">
+				<div class="container">
+					<div class="video-section__top">
+						<h2 class="section-title">Video journey</h2>
+						<p class="video-section__text">Enter and visit one of the most famous museums in the world and enjoy masterpieces such as Mona Lisa or Hammurabi's Code</p>
+					</div>
+					<div class="video-section__video">
+						<video src="assets/video/1.mp4" poster="assets/video/1.jpg"></video>
+						<button class="video__play-btn video__play-btn--big"></button>
+						<div class="video__player">
+							<div class="video__play-btn"></div>
+							<input type="range" value="54" min="0" max="100" step="1" class="progress">
+							<div class="video__volume"></div>
+							<input type="range" value="43" min="0" max="100" step="1" class="progress volume-progress">
+							<div class="video__full"></div>
+						</div>
+					</div>
+					<div class="video-slider">
+						<ul class="video-slider__slider">
+							<li class="video-slider__item">
+								<iframe width="560" height="315" src="https://www.youtube.com/embed/aWmJ5DgyWPI?si=mD_u3d7WXTEX9UKD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+							</li>
+							<li class="video-slider__item">
+								<iframe width="560" height="315" src="https://www.youtube.com/embed/Vi5D6FKhRmo?si=MRqkx3l_nSE0ZV0d" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+							</li>
+							<li class="video-slider__item">
+								<iframe width="560" height="315" src="https://www.youtube.com/embed/NOhDysLnTvY?si=omC6VBjmVzLuN-4K" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+							</li>
+						</ul>
+						<div class="video-slider__pagination">
+							<button class="video-slider__prev"></button>
+							<button class="video-slider__dot video-slider--active-btn"></button>
+							<button class="video-slider__dot"></button>
+							<button class="video-slider__dot"></button>
+							<button class="video-slider__dot"></button>
+							<button class="video-slider__dot"></button>
+							<button class="video-slider__next"></button>
+						</div>
+					</div>
+				</div>
 			</section>
 			<!-- gallery section -->
 			<section class="section dark-section">
@@ -157,13 +195,56 @@
 			<section class="section">
 				<div class="container"></div>
 			</section>
+			<!-- parallax -->
+			<div class="parallax"></div>
 			<!-- contacts section -->
 			<section class="section">
-				<div class="container"></div>
+				<div class="container">
+					<h2 class="section-title title-decoration">Contacts</h2>
+					<div class="contacts__row">
+						<div class="contacts__body">
+							<h3 class="contacts__museum-name">Palais Royal <br>Musee du Louvre</h3>
+							<ul class="contacts__list">
+								<li class="contacts__list-item">address: 75001 Paris, France</li>
+								<li class="contacts__list-item">phone:<a href="tel:+330140205050"> +33(0) 1 40 20 50 50</a></li>
+								<li class="contacts__list-item">mail:<a href="mailto:info@louvre.fr"> info@louvre.fr</a></li>
+							</ul>
+						</div>
+						<img src="assets/img/contacts/map.png" alt="map" class="contacts__map">
+					</div>
+				</div>
 			</section>
 		</main>
 		<footer class="footer dark-section">
-			<div class="container"></div>
+			<div class="container">
+				<div class="footer__top">
+					<nav class="footer__secondary-nav">
+						<a href="#!" class="logo">Louvre</a>
+						<ul class="footer__nav-block">
+							<li class="footer__nav-block-item"><a href="#!">Visiting</a></li>
+							<li class="footer__nav-block-item"><a href="#!">Explore</a></li>
+							<li class="footer__nav-block-item"><a href="#!">Video </a></li>
+						</ul>
+						<ul class="footer__nav-block">
+							<li class="footer__nav-block-item"><a href="#!">Gallery</a></li>
+							<li class="footer__nav-block-item"><a href="#!">Tickets</a></li>
+							<li class="footer__nav-block-item"><a href="#!">Contacts</a></li>
+						</ul>
+					</nav>
+					<ul class="footer__soc-media">
+						<li class="footer__soc-media-item"><a href="#!" class="youtube-icon"></a></li>
+						<li class="footer__soc-media-item"><a href="#!" class="instagram-icon"></a></li>
+						<li class="footer__soc-media-item"><a href="#!" class="facebook-icon"></a></li>
+						<li class="footer__soc-media-item"><a href="#!" class="twitter-icon"></a></li>
+						<li class="footer__soc-media-item"><a href="#!" class="pinterest-icon"></a></li>
+					</ul>
+				</div>
+				<div class="footer__bottom">
+					<p class="footer__date">© 2025</p>
+					<a href="#!" class="footer__school">The Rolling Scopes School</a>
+					<a href="#!" class="footer__username">Username</a>
+				</div>
+			</div>
 		</footer>
 	</div>
 </body>
