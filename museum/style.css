@@ -62,13 +62,19 @@ body {
 	font-family: roboto, sans-serif;
 }
 
-.section-title {
-	font-family: Forum;
-	font-size: 80px;
-	line-height: 90px;
-	letter-spacing: 5px;
-	text-transform: uppercase;
-	color: #9d8665;
+	.section-title {
+		margin-bottom: 100px;
+
+		font-family: Forum;
+		font-size: 80px;
+		line-height: 90px;
+		letter-spacing: 5px;
+		text-transform: uppercase;
+		color: #9d8665;
+	}
+
+.section-title--small-margin {
+	margin-bottom: 75px;
 }
 
 .section-title--dark {
@@ -98,18 +104,12 @@ body {
 }
 
 .section {
-
+	padding: 75px 0;
 }
 
 .dark-section {
 	background-color: #030303;
 	color: #fff;
-}
-
-.video-section {
-}
-
-.footer {
 }
 
 /* Header */
@@ -119,11 +119,6 @@ body {
 	color: #fff;
 }
 
-.container {
-	width: 1440px;
-	margin: 0 auto;
-}
-
 .header__row {
 	display: flex;
 	justify-content: space-between;
@@ -131,8 +126,13 @@ body {
 	height: 150px;
 }
 
+.container {
+	width: 1440px;
+	margin: 0 auto;
+}
+
 .logo {
-	padding-left: 74px;
+	padding: 2px 0 0 74px;
 
 	font-family: Forum;
 	font-size: 28px;
@@ -178,6 +178,14 @@ body {
 }
 
 /* Welcome section */
+
+.welcome {
+	padding: 0;
+}
+
+.welcome .section-title {
+	margin-bottom: 0;
+}
 
 .welcome-row {
 	position: relative;
@@ -336,7 +344,6 @@ body {
 	align-items: center;
 	flex-wrap: wrap;
 	gap: 75px 60px;
-	margin-bottom: 75px;
 }
 
 .visiting-cards__item {
@@ -432,7 +439,7 @@ body {
 .explore__img-block {
 	position: relative;
 
-	margin: 90px 0 75px;
+	margin-top: 15px;
 }
 
 .explore__before-container {
@@ -460,7 +467,10 @@ body {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	margin: 75px 0;
+}
+
+.video-section__top .section-title {
+	margin: 0;
 }
 
 .video-section__text {
@@ -602,13 +612,10 @@ body {
 	filter: invert(65%) sepia(8%) saturate(231%) hue-rotate(22deg) brightness(135%) contrast(89%);
 }
 
-.video-slider {
-}
-
 .video-slider__slider {
 	display: flex;
 	justify-content: space-between;
-	margin-bottom: 40px;
+	margin-bottom: 35px;
 
 }
 
@@ -627,7 +634,7 @@ body {
 	display: flex;
 	justify-content: space-between;
 	max-width: 200px;
-	margin: 0 auto 75px;
+	margin: 0 auto;
 }
 
 .video-slider__pagination>button {
@@ -664,6 +671,47 @@ body {
 	background-color: #333333;
 }
 
+/* gallery section */
+
+.gallery {
+	position: relative;
+
+	height: 2200px;
+	overflow: hidden;
+}
+
+.gallery::after {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	z-index: 1;
+
+	width: 100%;
+	height: 16%;
+
+	background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+}
+
+.gallery__container {
+	column-count: 3;
+	column-gap: 36px;
+}
+
+.gallery__img {
+	margin-bottom: 24px;
+}
+
+.gallery__img:nth-child(1),
+.gallery__img:nth-child(11) {
+	padding-top: 50px;
+}
+
+.gallery__img img {
+	width: 100%;
+	object-fit: cover;
+}
+
 /* tickets section */
 
 .tickets__title {
@@ -673,10 +721,11 @@ body {
 .tickets__row {
 	display: flex;
 	justify-content: space-between;
+	padding-top: 3px;
 }
 
 .tickets__img {
-	margin: 0 60px 75px 0;
+	margin-right: 60px;
 }
 
 .tickets__form {
@@ -717,6 +766,12 @@ body {
 
 	border: 2px solid #000;
 	border-radius: 50%;
+
+	transition: border-color 0.3s;
+}
+
+.form__radio:hover:before {
+	border-color: #9D8665;
 }
 
 .form__radio:checked::after {
@@ -741,8 +796,15 @@ body {
 	text-align: left;
 }
 
-.form__ticket-type .form__label {
+.form__radio-label {
 	padding-left: 35px;
+
+	cursor: pointer;
+	transition: color 0.3s;
+}
+
+.form__radio-label:hover {
+	color: #9D8665;
 }
 
 .form__amount {
@@ -756,8 +818,8 @@ body {
 	display: flex;
 	justify-content: space-between;
 	max-width: 150px;
-	margin: 15px 0 10px;
-	padding: 3px 14px;
+	margin: 14px 0 10px;
+	padding: 3px 10px;
 
 	font-weight: 400;
 	font-size: 32px;
@@ -770,6 +832,12 @@ body {
 	font: inherit;
 
 	background-color: transparent;
+
+	transition: color 0.3s;
+}
+
+.form__amount-btn:hover {
+	color: #9d8665;
 }
 
 .decrease-btn {
@@ -812,6 +880,12 @@ input::-webkit-inner-spin-button {
 
 	border-radius: 2px;
 	background: #000;
+
+	transition: background-color 0.3s;
+}
+
+.form__btn:hover {
+	background-color: #9D8665;
 }
 
 /* parallax */
@@ -828,7 +902,6 @@ input::-webkit-inner-spin-button {
 .contacts__row {
 	display: flex;
 	justify-content: space-between;
-	margin: 100px 0 75px;
 }
 
 .contacts__title {
