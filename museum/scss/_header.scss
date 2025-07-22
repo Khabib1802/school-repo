@@ -1,0 +1,65 @@
+@use "_variables" as var;
+
+/* Header
+----------------------------------------------------------------------------- */
+
+.header {
+  padding: 60px 0;
+
+  background-color: var.$c-bg-dark;
+  color: var.$c-white;
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__logo {
+  }
+
+  &__nav {
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+
+  svg {
+    margin-bottom: 7px;
+  }
+
+  &__title {
+    padding-left: 25px;
+
+    font-family: var.$ff-accent;
+    font-size: var.$fz-title-secondary;
+    letter-spacing: 5px;
+    line-height: 30px;
+    text-transform: uppercase;
+  }
+}
+
+.nav {
+  &__list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 55px;
+  }
+
+  &__item {
+    font-weight: 200;
+    font-size: var.$fz-main-text;
+    letter-spacing: 2px;
+    line-height: 100%;
+    text-transform: capitalize;
+  }
+
+  &__item-link {
+  }
+}
+
+/* Header
+----------------------------------------------------------------------------- */

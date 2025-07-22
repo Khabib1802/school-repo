@@ -1,0 +1,61 @@
+@use "_variables" as var;
+
+/* Base
+----------------------------------------------------------------------------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var.$ff-main;
+}
+
+.container {
+  width: 1440px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 75px 0;
+
+  &--dark {
+    background-color: var.$c-bg-dark;
+    color: var.$c-white;
+  }
+}
+
+.section-title {
+  margin-bottom: 75px;
+  padding-bottom: 25px;
+
+  font-family: var.$ff-accent;
+  font-size: var.$fz-title;
+  line-height: 90px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var.$c-gold;
+
+  &--dark {
+    color: var.$c-white;
+  }
+
+  &--decoration {
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+
+      height: 3px;
+      width: 100%;
+
+      background-color: var.$c-dark-red;
+    }
+  }
+}
+
+/* Base
+----------------------------------------------------------------------------- */
