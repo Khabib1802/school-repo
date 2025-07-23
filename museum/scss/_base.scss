@@ -1,4 +1,5 @@
 @use "_variables" as var;
+@use "_mixins" as mix;
 
 /* Base
 ----------------------------------------------------------------------------- */
@@ -12,12 +13,12 @@ body {
 }
 
 .container {
-  width: 1440px;
+  max-width: 1440px;
   margin: 0 auto;
 }
 
 .section {
-  padding: 75px 0;
+  padding: 75px 20px;
 
   &--dark {
     background-color: var.$c-bg-dark;
@@ -30,11 +31,34 @@ body {
   padding-bottom: 25px;
 
   font-family: var.$ff-accent;
-  font-size: var.$fz-title;
+  font-size: clamp(
+    var.$fz-title-bp-1,
+    calc(var.$fz-title-bp-1 + ((var.$fz-title - var.$fz-title-bp-1) / 1px * ((100vw - 1024px) / 416))),
+    var.$fz-title
+  );
   line-height: 90px;
   letter-spacing: 5px;
   text-transform: uppercase;
   color: var.$c-gold;
+
+  @media (max-width: var.$bp-1) {
+    margin-bottom: 60px;
+    padding-bottom: 20px;
+
+    font-size: var.$fz-title-bp-1;
+  }
+
+  @media (max-width: var.$bp-2) {
+    margin-bottom: 40px;
+
+    font-size: var.$fz-title-bp-2;
+    line-height: 60px;
+  }
+
+  @media (max-width: var.$bp-3) {
+    font-size: var.$fz-title-bp-3;
+    line-height: 40px;
+  }
 
   &--dark {
     color: var.$c-white;
@@ -53,6 +77,51 @@ body {
       width: 100%;
 
       background-color: var.$c-dark-red;
+    }
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+
+  @include mix.transition;
+  &:hover {
+    color: var.$c-gold;
+  }
+  &:active {
+    color: var.$c-gold-active;
+  }
+
+  svg {
+    position: relative;
+    bottom: 5px;
+    @media (max-width: var.$bp-3) {
+      bottom: 10px;
+
+      width: 29px;
+      height: 16px;
+    }
+  }
+
+  &__title {
+    padding-left: 25px;
+
+    font-family: var.$ff-accent;
+    font-size: var.$fz-title-secondary;
+    letter-spacing: 5px;
+    line-height: 30px;
+    text-transform: uppercase;
+
+    @media (max-width: var.$bp-2) {
+      line-height: 50px;
+    }
+    @media (max-width: var.$bp-3) {
+      position: relative;
+      bottom: 5px;
+
+      font-size: var.$fz-title-secondary-bp-3;
+      line-height: 20px;
     }
   }
 }

@@ -1,13 +1,24 @@
 @use "_variables" as var;
+@use "_mixins" as mix;
 
 /* Header
 ----------------------------------------------------------------------------- */
 
 .header {
-  padding: 60px 0;
+  padding: 60px 20px;
 
   background-color: var.$c-bg-dark;
   color: var.$c-white;
+
+  @media (max-width: var.$bp-1) {
+    padding: 50px 20px;
+  }
+  @media (max-width: var.$bp-2) {
+    padding: 30px 20px;
+  }
+  @media (max-width: var.$bp-3) {
+    padding: 35px 20px;
+  }
 
   &__row {
     display: flex;
@@ -16,28 +27,15 @@
   }
 
   &__logo {
+    @media (max-width: var.$bp-2) {
+      position: relative;
+      top: 7px;
+    }
   }
 
   &__nav {
-  }
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-
-  svg {
-    margin-bottom: 7px;
-  }
-
-  &__title {
-    padding-left: 25px;
-
-    font-family: var.$ff-accent;
-    font-size: var.$fz-title-secondary;
-    letter-spacing: 5px;
-    line-height: 30px;
-    text-transform: uppercase;
+    &__menu-burger {
+    }
   }
 }
 
@@ -47,6 +45,11 @@
     justify-content: space-between;
     align-items: center;
     gap: 55px;
+    gap: clamp(30px, calc(30px + (25 * ((100vw - 1024px) / 416))), 55px);
+
+    @media (max-width: var.$bp-1) {
+      display: none;
+    }
   }
 
   &__item {
@@ -58,6 +61,56 @@
   }
 
   &__item-link {
+    @include mix.transition;
+    &:hover {
+      color: var.$c-gold;
+    }
+    &:active {
+      color: var.$c-gold-active;
+    }
+  }
+}
+
+.menu-burger {
+  display: none;
+  position: relative;
+  z-index: 3;
+
+  width: 32px;
+  height: 18px;
+  background-color: var.$c-bg-dark;
+
+  span,
+  &::before,
+  &::after {
+    position: absolute;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background-color: var.$c-white;
+  }
+
+  &::before,
+  &::after {
+    content: "";
+  }
+
+  &::before {
+    top: 0;
+  }
+
+  &::after {
+    bottom: 0;
+  }
+
+  span {
+    transform: translateY(-50%);
+  }
+
+  @media (max-width: var.$bp-1) {
+    display: block;
   }
 }
 

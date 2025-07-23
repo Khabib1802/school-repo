@@ -4,8 +4,8 @@ $c-white: #ffffff;
 $c-black: #000000;
 $c-dark-red: #710707;
 $c-gold: #9d8665;
-$c-gold-hover: #9d8665;
 $c-gold-active: #7e6c51;
+$c-gold-slider: #d2b183;
 $c-grey-video-slider: #999999;
 $c-grey-video-slider-active: #333333;
 $c-bg-dark: #030303;
@@ -14,9 +14,21 @@ $c-grey-player-icon: #b3b3b3;
 // Font sizes
 
 $fz-title: 80px;
+$fz-title-bp-1: 50px;
+$fz-title-bp-2: 40px;
+$fz-title-bp-3: 28px;
+
 $fz-title-card: 32px;
+
 $fz-title-secondary: 28px;
+$fz-title-secondary-bp-1: 24px;
+$fz-title-secondary-bp-2: 20px;
+$fz-title-secondary-bp-3: 16px;
+
 $fz-main-text: 22px;
+$fz-main-text-bp-1: 20px;
+$fz-main-text-bp-3: 16px;
+
 $fz-subtext: 18px;
 
 // Fonts
@@ -29,3 +41,7 @@ $ff-accent: Forum, serif;
 $bp-1: 1024px;
 $bp-2: 768px;
 $bp-3: 420px;
+
+// Transition
+
+$trs-default: all 0.3s ease;

@@ -6,12 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="shortcut icon" href="./assets/img/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="css/main.css">
-  <link rel="stylesheet" href="style.css">
+  <!-- <link rel="stylesheet" href="style.css"> -->
   <title>Louvre Museum</title>
 </head>
 
 <body>
   <div class="wrapper">
+
     <header class="header">
       <div class="container">
         <div class="header__row">
@@ -21,7 +22,10 @@
             </svg>
             <h1 class="logo__title">Louvre</h1>
           </a>
-          <nav class="header__nav">
+          <nav class="header__nav nav">
+            <button class="nav__menu-burger menu-burger">
+              <span></span>
+            </button>
             <ul class="nav__list">
               <li class="nav__item"><a href="#visiting" class="nav__item-link">visiting</a></li>
               <li class="nav__item"><a href="#explore" class="nav__item-link">explore</a></li>
@@ -33,39 +37,41 @@
           </nav>
         </div>
       </div>
+
     </header>
+
     <main class="main">
-      <!-- welcome section -->
+
       <section class="welcome section section--dark">
         <div class="container">
-          <div class="welcome-row">
-            <div class="welcome-body">
-              <h2 class="section-title section-title--dark">Welcome <br> to the Louvre</h2>
-              <p class="welcome-subtitle">From the castle to the museum</p>
-              <a href="tours/tour7.html" target="_blank" class="welcome-link">Discover the Louvre</a>
+          <div class="welcome__row">
+            <div class="welcome__body">
+              <h2 class="section-title section-title--dark"><span>Welcome</span> to the Louvre</h2>
+              <p class="welcome__subtitle">From the castle to the museum</p>
+              <a href="tours/tour7.html" target="_blank" class="welcome__link">Discover the Louvre</a>
             </div>
-            <div class="welcome-slider">
-              <ul class="welcome-slider__slider">
-                <li class="welcome-slider__item">
+            <div class="welcome__slider welcome-slider">
+              <ul class="welcome-slider__slide-list">
+                <li class="welcome-slider__slide-item">
                   <img src="assets/img/welcome/1.jpg" alt="Mona Lisa">
                 </li>
               </ul>
               <div class="welcome-slider__pagination ">
-                <div class="welcome-slider__position"><span>01</span><span>|</span><span>05</span></div>
-                <div class="welcome-slider__dots">
-                  <button class="welcome-slider__dot welcome-slider--active-btn"></button>
-                  <button class="welcome-slider__dot"></button>
-                  <button class="welcome-slider__dot"></button>
-                  <button class="welcome-slider__dot"></button>
-                  <button class="welcome-slider__dot"></button>
-                </div>
+                <div class="welcome-slider__num"><span>01</span><span>|</span><span>05</span></div>
+                <ul class="welcome-slider__dot-list">
+                  <li class="welcome-slider__dot-item"><button class="welcome-slider__dot-btn welcome-slider__dot-btn--active"></button></li>
+                  <li class="welcome-slider__dot-item"><button class="welcome-slider__dot-btn"></button></li>
+                  <li class="welcome-slider__dot-item"><button class="welcome-slider__dot-btn"></button></li>
+                  <li class="welcome-slider__dot-item"><button class="welcome-slider__dot-btn"></button></li>
+                  <li class="welcome-slider__dot-item"><button class="welcome-slider__dot-btn"></button></li>
+                </ul>
                 <div class="welcome-slider__arrows">
-                  <button class="arrow">
+                  <button class="welcome-slider__arrow">
                     <svg width="30" height="8" viewBox="0 0 30 8" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M5.72254 8C3.90173 6.31339 1.99422 5.08262 0 4.30769V3.69231C1.99422 2.89459 3.90173 1.66382 5.72254 0H7.23988C6.37283 1.4359 5.53468 2.52991 4.72543 3.28205H30V4.71795H4.72543C5.53468 5.47009 6.37283 6.5641 7.23988 8H5.72254Z" fill="currentColor" />
                     </svg>
                   </button>
-                  <button class="arrow">
+                  <button class="welcome-slider__arrow">
                     <svg width="30" height="8" viewBox="0 0 30 8" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M24.2775 1.97284e-06C26.0983 1.68661 28.0058 2.91738 30 3.69231L30 4.30769C28.0058 5.10541 26.0983 6.33618 24.2775 8L22.7601 8C23.6272 6.5641 24.4653 5.47009 25.2746 4.71795L3.48964e-07 4.71795L5.01636e-07 3.28205L25.2746 3.28205C24.4653 2.52992 23.6272 1.4359 22.7601 1.86378e-06L24.2775 1.97284e-06Z" fill="currentColor" />
                     </svg>
@@ -77,9 +83,7 @@
         </div>
       </section>
 
-
-      <!-- visiting section -->
-      <section class="section" id="visiting">
+      <!-- <section class="section" id="visiting">
         <div class="container">
           <h2 class="section-title section-title--decoration">Virtual tour</h2>
           <div class="visiting-cards__row">
@@ -133,9 +137,9 @@
             </a>
           </div>
         </div>
-      </section>
-      <!-- explore section -->
-      <section class="section section--dark" id="explore">
+      </section> -->
+
+      <!-- <section class="section section--dark" id="explore">
         <div class="container">
           <div class="explore__row">
             <div class="explore__body">
@@ -159,9 +163,9 @@
             </div>
           </div>
         </div>
-      </section>
-      <!-- video section -->
-      <section class="section" id="video">
+      </section> -->
+
+      <!-- <section class="section" id="video">
         <div class="container">
           <div class="video-section__top section-title--small-margin">
             <h2 class="section-title">Video journey</h2>
@@ -209,9 +213,9 @@
             </div>
           </div>
         </div>
-      </section>
-      <!-- gallery section -->
-      <section class="gallery section section--dark" id="gallery">
+      </section> -->
+
+      <!-- <section class="gallery section section--dark" id="gallery">
         <div class="container">
           <h2 class="section-title section-title--dark section-title--small-margin">Art Gallery</h2>
           <div class="gallery__container">
@@ -232,9 +236,9 @@
             <div class="gallery__img"><img src="assets/img/gallery/15.jpg" alt="gallery image"></div>
           </div>
         </div>
-      </section>
-      <!-- tickets section -->
-      <section class="section" id="tickets">
+      </section> -->
+
+      <!-- <section class="section" id="tickets">
         <div class="container">
           <h2 class="section-title title-decoration">Buy tickets</h2>
           <div class="tickets__row">
@@ -287,11 +291,11 @@
             </form>
           </div>
         </div>
-      </section>
-      <!-- parallax -->
-      <div class="parallax"></div>
-      <!-- contacts section -->
-      <section class="section" id="contacts">
+      </section> -->
+
+      <!-- <div class="parallax"></div> -->
+
+      <!-- <section class="section" id="contacts">
         <div class="container">
           <h2 class="section-title title-decoration">Contacts</h2>
           <div class="contacts__row">
@@ -306,9 +310,11 @@
             <img src="assets/img/contacts/map.png" alt="map" class="contacts__map">
           </div>
         </div>
-      </section>
+      </section> -->
+
     </main>
-    <footer class="footer section--dark">
+
+    <!-- <footer class="footer section--dark">
       <div class="container">
         <div class="footer__top">
           <nav class="footer__secondary-nav">
@@ -373,7 +379,8 @@
           <a href="https://github.com/Khabib1802" target="_blank" class="footer__username">Username</a>
         </div>
       </div>
-    </footer>
+    </footer> -->
+
   </div>
 </body>
 

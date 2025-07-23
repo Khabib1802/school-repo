@@ -1,3 +1,7 @@
 // TODO Добавить миксины для адаптива
 
-// TODO Добавить миксины для тразишинов + создать переменные
+@use "_variables" as var;
+
+@mixin transition {
+  transition: var.$trs-default;
+}
