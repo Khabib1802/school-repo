@@ -408,6 +408,74 @@ img {
 }
 /* Fonts
 ----------------------------------------------------------------------------- */
+:root {
+  --fz-title: clamp(50px, calc(50px + (30 * ((100vw - 1024px) / 416))), 80px);
+  --fz-title-card: 32px;
+  --fz-title-secondary: 28px;
+  --fz-main-text: 22px;
+  --fz-subtext: 18px;
+}
+@media (max-width: 1024px) {
+  :root {
+    --fz-title: clamp(40px, calc(40px + (10 * ((100vw - 768px) / 256))), 50px);
+  }
+}
+@media (max-width: 768px) {
+  :root {
+    --fz-title: 40px;
+  }
+}
+@media (max-width: 420px) {
+  :root {
+    --fz-title: 28px;
+  }
+}
+@media (max-width: 1024px) {
+  :root {
+    --fz-title-card: 28px;
+  }
+}
+@media (max-width: 768px) {
+  :root {
+    --fz-title-card: 22px;
+  }
+}
+@media (max-width: 420px) {
+  :root {
+    --fz-title-card: 18px;
+  }
+}
+@media (max-width: 1024px) {
+  :root {
+    --fz-title-secondary: 24px;
+  }
+}
+@media (max-width: 768px) {
+  :root {
+    --fz-title-secondary: 20px;
+  }
+}
+@media (max-width: 420px) {
+  :root {
+    --fz-title-secondary: 16px;
+  }
+}
+@media (max-width: 1024px) {
+  :root {
+    --fz-main-text: 20px;
+  }
+}
+@media (max-width: 420px) {
+  :root {
+    --fz-main-text: 16px;
+  }
+}
+@media (max-width: 1024px) {
+  :root {
+    --fz-subtext: 16px;
+  }
+}
+
 /* Base
 ----------------------------------------------------------------------------- */
 html {
@@ -430,12 +498,21 @@ body {
   background-color: #030303;
   color: #ffffff;
 }
-
+@media (max-width: 1024px) {
+  .section {
+    padding: 60px 20px;
+  }
+}
+@media (max-width: 768px) {
+  .section {
+    padding: 40px 20px;
+  }
+}
 .section-title {
   margin-bottom: 75px;
   padding-bottom: 25px;
   font-family: Forum, serif;
-  font-size: clamp(50px, 50px + 30 * (100vw - 1024px) / 416, 80px);
+  font-size: var(--fz-title);
   line-height: 90px;
   letter-spacing: 5px;
   text-transform: uppercase;
@@ -445,19 +522,17 @@ body {
   .section-title {
     margin-bottom: 60px;
     padding-bottom: 20px;
-    font-size: 50px;
+    line-height: 75px;
   }
 }
 @media (max-width: 768px) {
   .section-title {
     margin-bottom: 40px;
-    font-size: 40px;
     line-height: 60px;
   }
 }
 @media (max-width: 420px) {
   .section-title {
-    font-size: 28px;
     line-height: 40px;
   }
 }
@@ -466,6 +541,12 @@ body {
 }
 .section-title--decoration {
   position: relative;
+  padding-bottom: 28px;
+}
+@media (max-width: 1024px) {
+  .section-title--decoration {
+    padding-bottom: 23px;
+  }
 }
 .section-title--decoration::after {
   content: "";
@@ -660,15 +741,22 @@ body {
   margin: clamp(50px, 50px + 100 * (100vw - 1024px) / 416, 150px) 0 0;
   padding-bottom: 25px;
 }
+@media (max-width: 1024px) {
+  .welcome .section-title {
+    line-height: 90px;
+  }
+}
 @media (max-width: 768px) {
   .welcome .section-title {
     margin-top: 0;
+    line-height: 60px;
     text-align: center;
   }
 }
 @media (max-width: 420px) {
   .welcome .section-title {
     margin-top: 5px;
+    line-height: 40px;
   }
 }
 .welcome .section-title span {
@@ -805,6 +893,11 @@ body {
 }
 @media (max-width: 1024px) {
   .welcome-slider__num {
+    font-size: 20px;
+  }
+}
+@media (max-width: 420px) {
+  .welcome-slider__num {
     gap: 5px;
     font-size: 16px;
   }
@@ -874,6 +967,137 @@ body {
 }
 
 /* Welcome section
+----------------------------------------------------------------------------- */
+/* Visiting section
+----------------------------------------------------------------------------- */
+.visiting__card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 75px 60px;
+}
+@media (max-width: 1480px) {
+  .visiting__card-row {
+    padding: 0 108px;
+    -moz-column-gap: 108px;
+         column-gap: 108px;
+  }
+}
+@media (max-width: 1024px) {
+  .visiting__card-row {
+    row-gap: 60px;
+    -moz-column-gap: 0;
+         column-gap: 0;
+    padding: 0 clamp(56px, 56px + 52 * (100vw - 768px) / 256, 108px);
+  }
+}
+@media (max-width: 768px) {
+  .visiting__card-row {
+    justify-content: center;
+    row-gap: 40px;
+    -moz-column-gap: 56px;
+         column-gap: 56px;
+    padding: 0 56px;
+  }
+}
+@media (max-width: 420px) {
+  .visiting__card-row {
+    row-gap: 40px;
+    padding: 0 50px;
+  }
+}
+.card-item {
+  width: clamp(330px, 32vw, 440px);
+}
+@media (max-width: 1024px) {
+  .card-item {
+    width: clamp(280px, 36.4vw, 330px);
+  }
+}
+@media (max-width: 768px) {
+  .card-item {
+    max-width: 280px;
+  }
+}
+.card-item__img {
+  margin-bottom: 25px;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+@media (max-width: 420px) {
+  .card-item__img {
+    max-height: 180px;
+  }
+}
+.card-item__title {
+  position: relative;
+  margin-bottom: 10px;
+  padding-bottom: 12px;
+  font-family: Forum;
+  font-size: var(--fz-title-card);
+  letter-spacing: clamp(3px, 3px + 2 * (100vw - 1024px) / 416, 5px);
+  text-transform: uppercase;
+}
+@media (max-width: 768px) {
+  .card-item__title {
+    padding-bottom: 10px;
+  }
+}
+@media (max-width: 420px) {
+  .card-item__title {
+    letter-spacing: 5px;
+    line-height: 20px;
+    padding-bottom: 12px;
+  }
+}
+.card-item__title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 70%;
+  background-color: #710707;
+  transition: all 0.3s ease;
+}
+@media (max-width: 1024px) {
+  .card-item__title::after {
+    width: 45%;
+  }
+}
+@media (max-width: 768px) {
+  .card-item__title::after {
+    width: 53.5%;
+  }
+}
+.card-item:hover .card-item__title::after {
+  width: 100%;
+}
+.card-item__text p {
+  margin-bottom: 10px;
+  font-weight: 200;
+  font-size: var(--fz-main-text);
+}
+@media (max-width: 768px) {
+  .card-item__text p {
+    font-size: 18px;
+  }
+}
+@media (max-width: 420px) {
+  .card-item__text p {
+    font-size: 16px;
+    line-height: 19px;
+  }
+}
+.card-item__text p:last-child {
+  margin-bottom: 0;
+  font-size: var(--fz-subtext);
+}
+
+/* Visiting section
 ----------------------------------------------------------------------------- */
 /* Footer
 ----------------------------------------------------------------------------- */

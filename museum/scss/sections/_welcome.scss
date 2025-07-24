@@ -38,13 +38,19 @@
     margin: clamp(50px, calc(50px + (100 * ((100vw - 1024px) / 416))), 150px) 0 0;
     padding-bottom: 25px;
 
+    @media (max-width: var.$bp-1) {
+      line-height: 90px;
+    }
     @media (max-width: var.$bp-2) {
       margin-top: 0;
 
+      line-height: 60px;
       text-align: center;
     }
     @media (max-width: var.$bp-3) {
       margin-top: 5px;
+
+      line-height: 40px;
     }
 
     span {
@@ -137,8 +143,8 @@
     }
   }
 
-  &__slide-list {
-  }
+  // &__slide-list {
+  // }
 
   &__slide-item {
     img {
@@ -191,6 +197,9 @@
     line-height: 40px;
 
     @media (max-width: var.$bp-1) {
+      font-size: var.$fz-main-text-bp-1;
+    }
+    @media (max-width: var.$bp-3) {
       gap: 5px;
 
       font-size: var.$fz-main-text-bp-3;

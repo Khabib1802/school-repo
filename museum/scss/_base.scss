@@ -24,6 +24,17 @@ body {
     background-color: var.$c-bg-dark;
     color: var.$c-white;
   }
+
+  @media (max-width: var.$bp-cont) {
+  }
+  @media (max-width: var.$bp-1) {
+    padding: 60px 20px;
+  }
+  @media (max-width: var.$bp-2) {
+    padding: 40px 20px;
+  }
+  @media (max-width: var.$bp-3) {
+  }
 }
 
 .section-title {
@@ -31,11 +42,7 @@ body {
   padding-bottom: 25px;
 
   font-family: var.$ff-accent;
-  font-size: clamp(
-    var.$fz-title-bp-1,
-    calc(var.$fz-title-bp-1 + ((var.$fz-title - var.$fz-title-bp-1) / 1px * ((100vw - 1024px) / 416))),
-    var.$fz-title
-  );
+  font-size: var(--fz-title);
   line-height: 90px;
   letter-spacing: 5px;
   text-transform: uppercase;
@@ -45,18 +52,16 @@ body {
     margin-bottom: 60px;
     padding-bottom: 20px;
 
-    font-size: var.$fz-title-bp-1;
+    line-height: 75px;
   }
 
   @media (max-width: var.$bp-2) {
     margin-bottom: 40px;
 
-    font-size: var.$fz-title-bp-2;
     line-height: 60px;
   }
 
   @media (max-width: var.$bp-3) {
-    font-size: var.$fz-title-bp-3;
     line-height: 40px;
   }
 
@@ -66,6 +71,18 @@ body {
 
   &--decoration {
     position: relative;
+
+    padding-bottom: 28px;
+
+    // @media (max-width: var.$bp-cont) {
+    // }
+    @media (max-width: var.$bp-1) {
+      padding-bottom: 23px;
+    }
+    // @media (max-width: var.$bp-2) {
+    // }
+    // @media (max-width: var.$bp-3) {
+    // }
 
     &::after {
       content: "";
