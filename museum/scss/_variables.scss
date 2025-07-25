@@ -5,6 +5,7 @@ $c-black: #000000;
 $c-dark-red: #710707;
 $c-gold: #9d8665;
 $c-gold-active: #7e6c51;
+$c-gold-span: #caaa7d;
 $c-gold-slider: #d2b183;
 $c-grey-video-slider: #999999;
 $c-grey-video-slider-active: #333333;
@@ -60,15 +61,17 @@ $trs-default: all 0.3s ease;
   @media (max-width: $bp-3) {
     --fz-title: 28px;
   }
-
   --fz-title-card: 32px;
+  @media (max-width: $bp-cont) {
+    --fz-title-card: 2.16vw;
+  }
   @media (max-width: $bp-1) {
-    --fz-title-card: 28px;
+    --fz-title-card: 2.73vw;
   }
   @media (max-width: $bp-2) {
-    --fz-title-card: 22px;
+    --fz-title-card: 2.86vw;
   }
-  @media (max-width: $bp-3) {
+  @media (max-width: 550px) {
     --fz-title-card: 18px;
   }
 

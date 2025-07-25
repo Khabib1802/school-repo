@@ -1,165 +1,11 @@
-.section-title--small-margin {
-	margin-bottom: 50px;
-}
-
-
-/* Visiting Section */
-
-.visiting-title {
-	margin: 75px 0 100px;
-}
-
-.visiting-cards__item {
-}
-
-.card-item {
-	display: block;
-}
-
-.card-item__title {
-	margin-bottom: 22px;
-}
-
-
-.card-item:hover .card-item__title::after {
-	width: 100%;
-}
-
-/* explore section */
-
-.explore__row {
-	display: flex;
-}
-
-.explore__body {
-	/* margin-right: 60px; */
-
-	color: #fff;
-}
-
-
-.explore__text {
-	padding-top: 5px;
-
-	font-size: 22px;
-	font-weight: 300;
-	line-height: 38.5px;
-}
-
-.explore__text p {
-	margin-bottom: 25px;
-}
-
-.explore__text span {
-	color: #caaa7d;
-}
-
-.explore__text p:last-child {
-	margin-bottom: 0;
-}
-
-.explore__img-block {
-	position: relative;
-
-	margin-top: 15px;
-  margin-left: 60px;
-}
-
-.explore__before-container {
-	position: absolute;
-	z-index: 1;
-
-	width: 61.111%;
-	height: 100%;
-	overflow: hidden;
-}
-
-.explore__shutter {
-	position: absolute;
-	top: 0;
-	left: 61.111%;
-	z-index: 1;
-
-	cursor: pointer;
-	transform: translateX(-50%);
-}
-
 /* video section */
 
-.video-section__top {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-}
-
-.video-section__top .section-title {
-	margin: 0;
-}
-
-.video-section__text {
-	max-width: 720px;
-	margin-left: 100px;
-
-	font-size: 22px;
-	font-weight: 300;
-	line-height: 38.5px;
-}
-
-.video-section__video {
-	position: relative;
-	width: 100%;
-	height: 650px;
-	margin-bottom: 125px;
-
-}
-
-.video-section__video video {
-	width: 100%;
-  height: 100%;
-	object-fit: cover;
-
-}
-
 .video__play-btn {
-	width: 0;
-	height: 0;
-
-	border-top: 15px solid transparent;
-	border-bottom: 15px solid transparent;
-	border-left: 23px solid #b3b3b3;
-	cursor: pointer;
-
 	transition: border-left-color 0.3s;
 }
 
 .video__play-btn:hover {
 	border-left-color: #989898;
-}
-
-.video__play-btn--big {
-	position: absolute;
-	top: 50%;
-	left: 50.8%	;
-
-	border-top: 60px solid transparent;
-	border-bottom: 60px solid transparent;
-	border-left: 90px solid #ffffff;
-
-	background-color: transparent;
-	transform: translateX(-50%) translateY(-50%);
-}
-
-.video__play-btn--big::before {
-	content: '';
-	position: absolute;
-
-	width: 220px;
-	height: 220px;
-	border: 10px solid #ffffff;
-	border-radius: 50%;
-
-	transform: translateX(-75%) translateY(-50%);
-	transition: border-color 0.3s;
 }
 
 .video__play-btn--big:hover::before {
@@ -172,42 +18,11 @@
 	left: 0;
 	z-index: 1;
 
-	display: flex;
-	align-items: center;
-	column-gap: 50px;
-	width: 100%;
-	height: 85px;
-	padding: 25px 30px;
-
-	background-color: #000000;
 }
 
-.progress {
-  height: 8px;
-	width: 930px;
 
-  background: linear-gradient(to right, #710707 0%, #710707 54%, #c4c4c4 54%, #c4c4c4 100%);
-  appearance: none;
-  cursor: pointer;
-}
-
-.progress::-webkit-slider-thumb {
-  width: 15px;
-  height: 15px;
-
-  background: #ffffff;
-  border-radius: 50%;
-  appearance: none;
-  cursor: pointer;
-}
 
 .video__volume {
-	width: 40px;
-	height: 30px;
-
-	background: url("assets/svg/video-slider/volume.svg") no-repeat;
-	cursor: pointer;
-
 	transition: filter 0.3s;
 }
 
@@ -215,19 +30,7 @@
 	filter: invert(65%) sepia(8%) saturate(231%) hue-rotate(22deg) brightness(135%) contrast(89%);
 }
 
-.volume-progress {
-	width: 155px;
-
-  background: linear-gradient(to right, #710707 0%, #710707 43%, #c4c4c4 43%, #c4c4c4 100%);
-}
-
 .video__full {
-	width: 35px;
-	height: 35px;
-
-	background: url("assets/svg/video-slider/full.svg");
-	cursor: pointer;
-
 	transition: filter 0.3s;
 }
 
@@ -236,8 +39,6 @@
 }
 
 .video-slider__slider {
-	display: flex;
-	justify-content: space-between;
 	margin-bottom: 37px;
 
 }
@@ -245,7 +46,6 @@
 .video-slider__item {
 	width: 450px;
 
-	aspect-ratio: 16 / 9;
 }
 
 .video-slider__item iframe {
@@ -253,18 +53,7 @@
 	height: 100%;
 }
 
-.video-slider__pagination {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	max-width: 200px;
-	margin: 0 auto;
-}
-
 .video-slider__dot {
-	width: 12px;
-	height: 12px;
-
 	transition: background-color 0.3s;
 }
 
@@ -280,12 +69,6 @@
 
 .video-slider__shifter:hover {
 	color: #710707;
-}
-
-
-.video-slider__dot {
-	border-radius: 50%;
-	background-color: #999999;
 }
 
 .video-slider__dot:hover {
