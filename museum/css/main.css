@@ -1467,7 +1467,7 @@ body {
 .video-slider__slide-list {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 35px;
+  margin-bottom: 30px;
 }
 @media (max-width: 768px) {
   .video-slider__slide-list {
@@ -1503,11 +1503,13 @@ body {
 @media (max-width: 768px) {
   .video-slider__pagination-list {
     max-width: 190px;
+    padding-bottom: 40px;
   }
 }
 @media (max-width: 420px) {
   .video-slider__pagination-list {
     max-width: 174px;
+    padding-bottom: 0;
   }
 }
 .video-slider__shifter {
@@ -1561,6 +1563,75 @@ body {
 }
 
 /* Video section
+----------------------------------------------------------------------------- */
+/* Gallery section
+----------------------------------------------------------------------------- */
+.gallery {
+  padding-bottom: 0;
+}
+.gallery__container {
+  position: relative;
+  height: 1960px;
+  overflow: hidden;
+}
+@media (max-width: 1480px) {
+  .gallery__container {
+    height: 132.43vw;
+  }
+}
+@media (max-width: 1024px) {
+  .gallery__container {
+    height: 123.53vw;
+  }
+}
+@media (max-width: 768px) {
+  .gallery__container {
+    height: 140.62vw;
+  }
+}
+.gallery__container::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 16%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+}
+.gallery__inner-container {
+  height: 3046px;
+  -moz-column-count: 3;
+       column-count: 3;
+  -moz-column-gap: 36px;
+       column-gap: 36px;
+}
+@media (max-width: 768px) {
+  .gallery__inner-container {
+    -moz-column-count: 2;
+         column-count: 2;
+    -moz-column-gap: 24px;
+         column-gap: 24px;
+  }
+}
+.gallery__img {
+  margin-bottom: 24px;
+}
+.gallery__img:nth-child(1), .gallery__img:nth-child(11) {
+  padding-top: 50px;
+}
+@media (max-width: 768px) {
+  .gallery__img:nth-child(11) {
+    padding-top: 0;
+  }
+}
+.gallery__img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+/* Gallery section
 ----------------------------------------------------------------------------- */
 /* Footer
 ----------------------------------------------------------------------------- */
