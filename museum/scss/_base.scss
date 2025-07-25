@@ -1,0 +1,146 @@
+@use "_variables" as var;
+@use "_mixins" as mix;
+
+/* Base
+----------------------------------------------------------------------------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var.$ff-main;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 75px 20px;
+
+  &--dark {
+    background-color: var.$c-bg-dark;
+    color: var.$c-white;
+  }
+
+  @media (max-width: var.$bp-cont) {
+    padding: 5.2vw 20px;
+  }
+  @media (max-width: var.$bp-1) {
+    padding: 60px 20px;
+  }
+  @media (max-width: var.$bp-2) {
+    padding: 40px 20px;
+  }
+  @media (max-width: var.$bp-3) {
+  }
+}
+
+.section-title {
+  margin-bottom: 75px;
+
+  font-family: var.$ff-accent;
+  font-size: var(--fz-title);
+  line-height: 90px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var.$c-gold;
+
+  @media (max-width: var.$bp-1) {
+    margin-bottom: 60px;
+
+    line-height: 75px;
+  }
+
+  @media (max-width: var.$bp-2) {
+    margin-bottom: 40px;
+
+    line-height: 60px;
+  }
+
+  @media (max-width: var.$bp-3) {
+    line-height: 40px;
+  }
+
+  &--dark {
+    color: var.$c-white;
+  }
+
+  &--decoration {
+    position: relative;
+
+    padding-bottom: 28px;
+
+    // @media (max-width: var.$bp-cont) {
+    // }
+    @media (max-width: var.$bp-1) {
+      padding-bottom: 23px;
+    }
+    // @media (max-width: var.$bp-2) {
+    // }
+    // @media (max-width: var.$bp-3) {
+    // }
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+
+      height: 3px;
+      width: 100%;
+
+      background-color: var.$c-dark-red;
+    }
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+
+  @include mix.transition;
+  &:hover {
+    color: var.$c-gold;
+  }
+  &:active {
+    color: var.$c-gold-active;
+  }
+
+  svg {
+    position: relative;
+    bottom: 5px;
+    @media (max-width: var.$bp-3) {
+      bottom: 10px;
+
+      width: 29px;
+      height: 16px;
+    }
+  }
+
+  &__title {
+    padding-left: 25px;
+
+    font-family: var.$ff-accent;
+    font-size: var.$fz-title-secondary;
+    letter-spacing: 5px;
+    line-height: 30px;
+    text-transform: uppercase;
+
+    @media (max-width: var.$bp-2) {
+      line-height: 50px;
+    }
+    @media (max-width: var.$bp-3) {
+      position: relative;
+      bottom: 5px;
+
+      font-size: var.$fz-title-secondary-bp-3;
+      line-height: 20px;
+    }
+  }
+}
+
+/* Base
+----------------------------------------------------------------------------- */

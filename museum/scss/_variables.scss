@@ -1,0 +1,113 @@
+// Colors
+
+$c-white: #ffffff;
+$c-black: #000000;
+$c-dark-red: #710707;
+$c-gold: #9d8665;
+$c-gold-active: #7e6c51;
+$c-gold-span: #caaa7d;
+$c-gold-slider: #d2b183;
+$c-grey-video-slider: #999999;
+$c-grey-video-slider-active: #333333;
+$c-bg-dark: #030303;
+$c-grey-player-icon: #b3b3b3;
+
+// Font sizes
+
+$fz-title: 80px;
+$fz-title-bp-1: 50px;
+$fz-title-bp-2: 40px;
+$fz-title-bp-3: 28px;
+
+$fz-title-card: 32px;
+
+$fz-title-secondary: 28px;
+$fz-title-secondary-bp-1: 24px;
+$fz-title-secondary-bp-2: 20px;
+$fz-title-secondary-bp-3: 16px;
+
+$fz-main-text: 22px;
+$fz-main-text-bp-1: 20px;
+$fz-main-text-bp-3: 16px;
+
+$fz-subtext: 18px;
+
+// Fonts
+
+$ff-main: Roboto, sans-serif;
+$ff-accent: Forum, serif;
+
+// Breakpoints
+
+$bp-cont: 1480px;
+$bp-1: 1024px;
+$bp-2: 768px;
+$bp-3: 420px;
+
+// Transition
+
+$trs-default: all 0.3s ease;
+
+// Font sizes
+
+:root {
+  --fz-title: clamp(50px, calc(50px + (30 * ((100vw - 1024px) / 416))), 80px);
+  @media (max-width: $bp-1) {
+    --fz-title: clamp(40px, calc(40px + (10 * ((100vw - 768px) / 256))), 50px);
+  }
+  @media (max-width: $bp-2) {
+    --fz-title: 40px;
+  }
+  @media (max-width: $bp-3) {
+    --fz-title: 28px;
+  }
+  --fz-title-card: 32px;
+  @media (max-width: $bp-cont) {
+    --fz-title-card: 2.16vw;
+  }
+  @media (max-width: $bp-1) {
+    --fz-title-card: 2.73vw;
+  }
+  @media (max-width: $bp-2) {
+    --fz-title-card: 2.86vw;
+  }
+  @media (max-width: 550px) {
+    --fz-title-card: 18px;
+  }
+
+  --fz-title-secondary: 28px;
+  @media (max-width: $bp-1) {
+    --fz-title-secondary: 24px;
+  }
+  @media (max-width: $bp-2) {
+    --fz-title-secondary: 20px;
+  }
+  @media (max-width: $bp-3) {
+    --fz-title-secondary: 16px;
+  }
+
+  --fz-main-text: 22px;
+  @media (max-width: $bp-1) {
+    --fz-main-text: 20px;
+  }
+  // @media (max-width: $bp-2) {
+  //   --fz-main-text: 18px;
+  // }
+  @media (max-width: $bp-3) {
+    --fz-main-text: 16px;
+  }
+
+  --fz-subtext: 18px;
+  @media (max-width: $bp-1) {
+    --fz-subtext: 16px;
+  }
+}
+
+// @media (max-width: var.$bp-cont) {
+// }
+// @media (max-width: var.$bp-1) {
+// }
+// @media (max-width: var.$bp-2) {
+// }
+// @media (max-width: var.$bp-3) {
+// }

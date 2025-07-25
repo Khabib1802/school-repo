@@ -1,0 +1,59 @@
+/* Nullstyle
+----------------------------------------------------------------------------- */
+
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  -webkit-box-sizing: inherit;
+  box-sizing: inherit;
+}
+
+input,
+button,
+textarea {
+  font-family: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: 400;
+  margin: inherit;
+}
+
+a,
+a:visited {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  background-color: inherit;
+  cursor: pointer;
+}
+
+img {
+  vertical-align: top;
+}
+
+/* Nullstyle
+----------------------------------------------------------------------------- */
