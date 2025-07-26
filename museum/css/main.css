@@ -614,6 +614,18 @@ body {
   }
 }
 
+.parallax {
+  width: 100%;
+  height: 400px;
+  background: url("../assets/img/parallax.jpg") fixed center;
+  background-size: cover;
+}
+@media (max-width: 768px) {
+  .parallax {
+    height: 300px;
+  }
+}
+
 /* Base
 ----------------------------------------------------------------------------- */
 /* Header
@@ -1895,6 +1907,80 @@ body {
 }
 
 /* Tickets section
+----------------------------------------------------------------------------- */
+/* Contacts section
+----------------------------------------------------------------------------- */
+.contacts__row {
+  display: flex;
+  justify-content: space-between;
+}
+@media (max-width: 768px) {
+  .contacts__row {
+    flex-direction: column;
+  }
+}
+.contacts__museum-name {
+  margin-bottom: 50px;
+  font-size: var(--fz-title-secondary);
+  font-weight: 500;
+}
+@media (max-width: 1024px) {
+  .contacts__museum-name {
+    margin-bottom: 35px;
+  }
+}
+@media (max-width: 768px) {
+  .contacts__museum-name {
+    margin-bottom: 40px;
+  }
+}
+.contacts__list {
+  font-size: var(--fz-main-text);
+  font-weight: 300;
+}
+@media (max-width: 768px) {
+  .contacts__list {
+    font-size: 18px;
+  }
+}
+@media (max-width: 420px) {
+  .contacts__list {
+    font-size: var(--fz-main-text);
+  }
+}
+.contacts__list-item:not(:last-child) {
+  margin-bottom: 25px;
+}
+@media (max-width: 1024px) {
+  .contacts__list-item:not(:last-child) {
+    margin-bottom: 15px;
+  }
+}
+.contacts__list-item a {
+  transition: all 0.3s ease;
+}
+.contacts__list-item a:hover {
+  color: #9d8665;
+}
+.contacts__list-item a:active {
+  color: #7e6c51;
+}
+.contacts__map {
+  width: 66.667%;
+}
+@media (max-width: 1024px) {
+  .contacts__map {
+    width: 70.528%;
+  }
+}
+@media (max-width: 768px) {
+  .contacts__map {
+    width: 100%;
+    margin-top: 40px;
+  }
+}
+
+/* Contacts section
 ----------------------------------------------------------------------------- */
 /* Footer
 ----------------------------------------------------------------------------- */

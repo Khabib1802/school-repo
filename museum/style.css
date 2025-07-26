@@ -1,41 +1,4 @@
-/* parallax */
-
-.parallax {
-	width: 100%;
-	height: 400px;
-	background: url("assets/img/parallax.jpg") fixed;
-	background-size: cover;
-}
-
 /* contacts section */
-
-.contacts__row {
-	display: flex;
-	justify-content: space-between;
-}
-
-.contacts__title {
-	margin-top: 75px;
-}
-
-.contacts__body {
-}
-
-.contacts__museum-name {
-	margin-bottom: 50px;
-
-	font-size: 28px;
-	font-weight: 500;
-}
-
-.contacts__list {
-	font-size: 22px;
-	font-weight: 300;
-}
-
-.contacts__list-item {
-	margin-bottom: 25px;
-}
 
 .contacts__list-item a {
 	transition: color 0.3s;
@@ -47,10 +10,6 @@
 
 .contacts__list-item a:active {
 	color: #7E6C51;
-}
-
-.contacts__list-item:last-child {
-	margin-bottom: 0;
 }
 
 .contacts__map {
