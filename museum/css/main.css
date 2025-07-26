@@ -360,6 +360,10 @@ img {
   vertical-align: top;
 }
 
+fieldset {
+  padding: 0;
+}
+
 /* Nullstyle
 ----------------------------------------------------------------------------- */
 /* Fonts
@@ -1251,6 +1255,7 @@ body {
     margin-bottom: 40px;
   }
 }
+
 .video-player__video {
   display: flex;
   flex-direction: column;
@@ -1632,6 +1637,264 @@ body {
 }
 
 /* Gallery section
+----------------------------------------------------------------------------- */
+/* Tickets section
+----------------------------------------------------------------------------- */
+.tickets__row {
+  display: flex;
+  justify-content: space-between;
+}
+@media (max-width: 650px) {
+  .tickets__row {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.tickets__img {
+  width: 50%;
+  margin-right: 60px;
+}
+@media (max-width: 1024px) {
+  .tickets__img {
+    width: 71.13%;
+    max-height: 440px;
+    margin-right: 80px;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+}
+@media (max-width: 950px) {
+  .tickets__img {
+    width: 61%;
+    max-height: 340px;
+    margin-right: 60px;
+  }
+}
+@media (max-width: 650px) {
+  .tickets__img {
+    width: 100%;
+    margin: 0 0 40px;
+  }
+}
+@media (max-width: 650px) {
+  .tickets__img {
+    max-height: 160px;
+  }
+}
+.tickets__form {
+  display: flex;
+  justify-content: space-between;
+  flex: auto;
+}
+
+.form__fieldset--end {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+@media (max-width: 1024px) {
+  .form__fieldset--end {
+    align-items: flex-start;
+  }
+}
+@media (max-width: 650px) {
+  .form__fieldset--end {
+    align-items: center;
+  }
+}
+.form__fieldset--end legend {
+  text-align: right;
+}
+@media (max-width: 1024px) {
+  .form__fieldset--end legend {
+    text-align: left;
+  }
+}
+@media (max-width: 650px) {
+  .form__fieldset--end legend {
+    text-align: center;
+  }
+}
+@media (max-width: 1024px) {
+  .form__fieldset--start {
+    display: none;
+  }
+}
+.form__title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+@media (max-width: 1024px) {
+  .form__title {
+    margin-bottom: 30px;
+  }
+}
+@media (max-width: 950px) {
+  .form__title {
+    margin-bottom: 40px;
+  }
+}
+@media (max-width: 650px) {
+  .form__title {
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+}
+.form__radio-box {
+  display: flex;
+  flex-direction: column;
+}
+.form__radio-label {
+  position: relative;
+  margin-top: 26px;
+  padding-left: 35px;
+  font-size: 22px;
+  font-weight: 300;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.form__radio-label:hover {
+  color: #9d8665;
+}
+.form__radio {
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+}
+.form__radio::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 0;
+  width: 17px;
+  height: 17px;
+  border: 2px solid #000000;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.form__radio:hover::before {
+  border-color: #9d8665;
+}
+.form__radio:checked::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 5px;
+  width: 7px;
+  height: 7px;
+  background-color: #000000;
+  border-radius: 50%;
+}
+@media (max-width: 1024px) {
+  .form__counter-box {
+    max-width: 175px;
+  }
+}
+.form__counter-label {
+  font-size: 22px;
+  font-weight: 300;
+}
+@media (max-width: 650px) {
+  .form__counter-label {
+    font-size: 16px;
+  }
+}
+.form__amount-counter {
+  display: flex;
+  justify-content: space-between;
+  max-width: 150px;
+  margin: 15px 0 10px;
+  padding: 4px 10px;
+  font-size: var(--fz-title-card);
+  font-weight: 300;
+  border: 3px solid #000000;
+}
+@media (max-width: 1024px) {
+  .form__amount-counter {
+    max-width: 100%;
+    margin: 10px 0 25px;
+    padding: 4px 12px;
+  }
+}
+@media (max-width: 650px) {
+  .form__amount-counter {
+    margin: 15px 0 20px;
+  }
+}
+.form__amount-btn {
+  font-size: 32px;
+  transition: all 0.3s ease;
+}
+.form__amount-btn:hover {
+  color: #9d8665;
+}
+.form__count {
+  width: 100%;
+  margin: 0 5px;
+  font-size: 22px;
+  font-weight: 300;
+  text-align: center;
+}
+.form input::-webkit-outer-spin-button,
+.form input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+.form__total {
+  margin: 40px 0 60px;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1.65px;
+}
+@media (max-width: 1024px) {
+  .form__total {
+    margin: 0 0 70px;
+  }
+  .form__total span::before {
+    content: "";
+    display: inline-block;
+    width: 15px;
+  }
+}
+@media (max-width: 950px) {
+  .form__total {
+    margin: 15px 0 40px;
+  }
+}
+@media (max-width: 650px) {
+  .form__total {
+    margin-top: 25px;
+    font-size: 16px;
+    letter-spacing: normal;
+  }
+  .form__total span::before {
+    content: "";
+    display: none;
+  }
+}
+.form__btn {
+  padding: 13px 38px;
+  font-size: 22px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: #ffffff;
+  background-color: #000000;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+.form__btn:hover {
+  color: #000000;
+  background-color: #9d8665;
+}
+@media (max-width: 650px) {
+  .form__btn {
+    padding: 15px 50px;
+    font-size: 16px;
+  }
+}
+
+/* Tickets section
 ----------------------------------------------------------------------------- */
 /* Footer
 ----------------------------------------------------------------------------- */
