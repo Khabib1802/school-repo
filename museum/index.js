@@ -14,6 +14,6 @@ if (menuBurger) {
     welcomeBody.classList.toggle('open');
     welcomeSlider.classList.toggle('open');
     navBottom.classList.toggle('open');
-
   });
 }
+
