@@ -1,0 +1,80 @@
+@use "../_variables" as var;
+@use "../_mixins" as mix;
+
+/* Gallery section
+----------------------------------------------------------------------------- */
+
+.gallery {
+  padding-bottom: 0;
+
+  &__container {
+    position: relative;
+
+    height: 1960px;
+    overflow: hidden;
+
+    @media (max-width: var.$bp-cont) {
+      height: 132.43vw;
+    }
+    @media (max-width: var.$bp-1) {
+      height: 123.53vw;
+    }
+    @media (max-width: var.$bp-2) {
+      height: 140.62vw;
+    }
+    // @media (max-width: var.$bp-3) {
+    // }
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      z-index: 1;
+
+      width: 100%;
+      height: 16%;
+
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+    }
+  }
+
+  &__inner-container {
+    height: 3046px;
+    column-count: 3;
+    column-gap: 36px;
+
+    // @media (max-width: var.$bp-cont) {
+    // }
+    // @media (max-width: var.$bp-1) {
+    // }
+    @media (max-width: var.$bp-2) {
+      column-count: 2;
+      column-gap: 24px;
+    }
+    // @media (max-width: var.$bp-3) {
+    // }
+  }
+
+  &__img {
+    margin-bottom: 24px;
+
+    &:nth-child(1),
+    &:nth-child(11) {
+      padding-top: 50px;
+    }
+    @media (max-width: var.$bp-2) {
+      &:nth-child(11) {
+        padding-top: 0;
+      }
+    }
+
+    img {
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+/* Gallery section
+----------------------------------------------------------------------------- */
