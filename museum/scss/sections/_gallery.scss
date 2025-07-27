@@ -22,8 +22,9 @@
     @media (max-width: var.$bp-2) {
       height: 140.62vw;
     }
-    // @media (max-width: var.$bp-3) {
-    // }
+    @media (max-width: var.$bp-3) {
+      height: 150.62vw;
+    }
 
     &::after {
       content: "";
