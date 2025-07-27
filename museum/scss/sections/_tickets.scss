@@ -1,0 +1,311 @@
+@use "../_variables" as var;
+@use "../_mixins" as mix;
+
+/* Tickets section
+----------------------------------------------------------------------------- */
+
+.tickets {
+  &__row {
+    display: flex;
+    justify-content: space-between;
+
+    @media (max-width: 650px) {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  &__img {
+    width: 50%;
+    margin-right: 60px;
+
+    // @media (max-width: var.$bp-cont) {
+    // }
+    @media (max-width: var.$bp-1) {
+      width: 71.13%;
+      max-height: 440px;
+      margin-right: 80px;
+
+      object-fit: cover;
+    }
+
+    @media (max-width: 950px) {
+      width: 61%;
+      max-height: 340px;
+      margin-right: 60px;
+    }
+    @media (max-width: 650px) {
+      width: 100%;
+      margin: 0 0 40px;
+    }
+    @media (max-width: 650px) {
+      max-height: 160px;
+    }
+  }
+
+  &__form {
+    display: flex;
+    justify-content: space-between;
+    flex: auto;
+  }
+}
+
+.form {
+  &__fieldset {
+    &--end {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+
+      // @media (max-width: var.$bp-cont) {
+      // }
+      @media (max-width: var.$bp-1) {
+        align-items: flex-start;
+      }
+      @media (max-width: 650px) {
+        align-items: center;
+      }
+      // @media (max-width: var.$bp-3) {
+      // }
+
+      legend {
+        text-align: right;
+
+        @media (max-width: var.$bp-1) {
+          text-align: left;
+        }
+        @media (max-width: 650px) {
+          text-align: center;
+        }
+      }
+    }
+    &--start {
+      // @media (max-width: var.$bp-cont) {
+      // }
+      @media (max-width: var.$bp-1) {
+        display: none;
+      }
+      // @media (max-width: var.$bp-2) {
+      // }
+      // @media (max-width: var.$bp-3) {
+      // }
+    }
+  }
+
+  &__title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+
+    // @media (max-width: var.$bp-cont) {
+    // }
+    @media (max-width: var.$bp-1) {
+      margin-bottom: 30px;
+    }
+    @media (max-width: 950px) {
+      margin-bottom: 40px;
+    }
+    @media (max-width: 650px) {
+      margin-bottom: 20px;
+
+      font-size: 16px;
+    }
+  }
+
+  &__radio-box {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__radio-label {
+    position: relative;
+
+    margin-top: 26px;
+    padding-left: 35px;
+
+    font-size: 22px;
+    font-weight: 300;
+
+    cursor: pointer;
+
+    @include mix.transition;
+    &:hover {
+      color: var.$c-gold;
+    }
+  }
+
+  &__radio {
+    appearance: none;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 5px;
+      left: 0;
+
+      width: 17px;
+      height: 17px;
+
+      border: 2px solid var.$c-black;
+      border-radius: 50%;
+
+      cursor: pointer;
+      @include mix.transition;
+    }
+
+    &:hover::before {
+      border-color: var.$c-gold;
+    }
+
+    &:checked::after {
+      content: "";
+      position: absolute;
+      top: 10px;
+      left: 5px;
+
+      width: 7px;
+      height: 7px;
+
+      background-color: var.$c-black;
+      border-radius: 50%;
+    }
+  }
+
+  &__counter-box {
+    @media (max-width: var.$bp-1) {
+      max-width: 175px;
+    }
+  }
+
+  &__counter-label {
+    font-size: 22px;
+    font-weight: 300;
+
+    @media (max-width: 650px) {
+      font-size: 16px;
+    }
+  }
+
+  &__amount-counter {
+    display: flex;
+    justify-content: space-between;
+    max-width: 150px;
+    margin: 15px 0 10px;
+    padding: 4px 10px;
+
+    font-size: var(--fz-title-card);
+    font-weight: 300;
+
+    border: 3px solid var.$c-black;
+
+    // @media (max-width: var.$bp-cont) {
+    // }
+    @media (max-width: var.$bp-1) {
+      max-width: 100%;
+      margin: 10px 0 25px;
+      padding: 4px 12px;
+    }
+    @media (max-width: 650px) {
+      margin: 15px 0 20px;
+    }
+    // @media (max-width: var.$bp-3) {
+    // }
+  }
+
+  &__amount-btn {
+    font-size: 32px;
+
+    @include mix.transition;
+    &:hover {
+      color: var.$c-gold;
+    }
+  }
+
+  &__count {
+    width: 100%;
+    margin: 0 5px;
+
+    font-size: 22px;
+    font-weight: 300;
+    text-align: center;
+
+    // @media (max-width: var.$bp-cont) {
+    // }
+    @media (max-width: var.$bp-1) {
+    }
+    // @media (max-width: var.$bp-2) {
+    // }
+    // @media (max-width: var.$bp-3) {
+    // }
+  }
+
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+  }
+
+  &__total {
+    margin: 40px 0 60px;
+
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1.65px;
+
+    // @media (max-width: var.$bp-cont) {
+    // }
+    @media (max-width: var.$bp-1) {
+      margin: 0 0 70px;
+
+      span::before {
+        content: "";
+        display: inline-block;
+        width: 15px;
+      }
+    }
+    @media (max-width: 950px) {
+      margin: 15px 0 40px;
+    }
+    @media (max-width: 650px) {
+      margin-top: 25px;
+
+      font-size: 16px;
+      letter-spacing: normal;
+
+      span::before {
+        content: "";
+        display: none;
+      }
+    }
+  }
+
+  &__btn {
+    padding: 13px 38px;
+
+    font-size: 22px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    color: var.$c-white;
+
+    background-color: var.$c-black;
+    border-radius: 2px;
+
+    @include mix.transition;
+    &:hover {
+      color: var.$c-black;
+      background-color: var.$c-gold;
+    }
+
+    @media (max-width: 650px) {
+      padding: 15px 50px;
+
+      font-size: 16px;
+    }
+  }
+}
+// .decrease-btn {
+// }
+// .increase-btn {
+// }
+
+/* Tickets section
+----------------------------------------------------------------------------- */
