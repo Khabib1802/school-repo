@@ -31,7 +31,15 @@
 
   &__body {
     position: relative;
+    left: 0;
     z-index: 2;
+
+    @media (max-width: var.$bp-1) {
+      @include mix.transition;
+      &.open {
+        left: -100vw;
+      }
+    }
   }
 
   .section-title {
@@ -110,6 +118,15 @@
     right: 0;
     top: 0;
     z-index: 0;
+
+    @media (max-width: var.$bp-2) {
+      left: 0;
+
+      @include mix.transition;
+      &.open {
+        left: -100vw;
+      }
+    }
   }
 }
 
