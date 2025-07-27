@@ -145,7 +145,7 @@ body {
 .parallax {
   width: 100%;
   height: 400px;
-  background: url("../assets/img/parallax.jpg") fixed center;
+  background: url("../assets/img/parallax.webp") fixed center;
   background-size: cover;
 
   @media (max-width: var.$bp-2) {
