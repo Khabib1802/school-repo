@@ -18,3 +18,19 @@ if (menuBurger) {
     navBottom.classList.toggle('open');
   });
 }
+
+document.addEventListener('click', () => {
+  const isClickInsideNavList = navList.contains(event.target);
+  const isClickInsideNavBottom = navBottom.contains(event.target);
+  const isClickOnBurger = menuBurger.contains(event.target);
+
+
+  if (!isClickInsideNavList && !isClickInsideNavBottom && !isClickOnBurger && navList.classList.contains('open')) {
+
+    menuBurger.classList.remove('open');
+    navList.classList.remove('open');
+    welcomeBody.classList.remove('open');
+    welcomeSlider.classList.remove('open');
+    navBottom.classList.remove('open');
+  }
+});
