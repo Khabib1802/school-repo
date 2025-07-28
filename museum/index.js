@@ -5,11 +5,7 @@ const welcomeSlider = document.querySelector('.welcome__slider');
 const navBottom = document.querySelector('.nav__bottom');
 const navItemLink = document.querySelector('.nav__item-link');
 
-
-
-
 if (menuBurger) {
-
   menuBurger.addEventListener('click', () => {
     menuBurger.classList.toggle('open');
     navList.classList.toggle('open');
@@ -24,9 +20,7 @@ document.addEventListener('click', () => {
   const isClickInsideNavBottom = navBottom.contains(event.target);
   const isClickOnBurger = menuBurger.contains(event.target);
 
-
   if (!isClickInsideNavList && !isClickInsideNavBottom && !isClickOnBurger && navList.classList.contains('open')) {
-
     menuBurger.classList.remove('open');
     navList.classList.remove('open');
     welcomeBody.classList.remove('open');
