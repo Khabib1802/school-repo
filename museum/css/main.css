@@ -1470,7 +1470,7 @@ body {
     width: 10.5vw;
   }
 }
-@media (max-width: 420px) {
+@media (max-width: 650px) {
   .video-player__play-btn svg {
     width: 11.9vw;
   }
@@ -1498,7 +1498,7 @@ body {
     padding: 12px 30px;
   }
 }
-@media (max-width: 420px) {
+@media (max-width: 650px) {
   .video-player__control {
     padding: 16px 20px;
   }
@@ -1518,7 +1518,7 @@ body {
     width: 26px;
   }
 }
-@media (max-width: 420px) {
+@media (max-width: 650px) {
   .video-player__play {
     width: 14px;
     height: 18px;
@@ -1558,7 +1558,7 @@ body {
     transform: translateY(-100%);
   }
 }
-@media (max-width: 420px) {
+@media (max-width: 650px) {
   .video-player__progress {
     height: 4px;
   }
@@ -1582,7 +1582,7 @@ body {
     width: 63.28vw;
   }
 }
-@media (max-width: 420px) {
+@media (max-width: 650px) {
   .video-player__progress--volume {
     width: 47.61vw;
   }
@@ -1602,7 +1602,7 @@ body {
     height: 13px;
   }
 }
-@media (max-width: 420px) {
+@media (max-width: 650px) {
   .video-player__progress::-webkit-slider-thumb {
     width: 10px;
     height: 10px;
@@ -1614,7 +1614,7 @@ body {
     height: 20px;
   }
 }
-@media (max-width: 420px) {
+@media (max-width: 650px) {
   .video-player__volume {
     width: 18px;
     height: 14px;
@@ -1630,7 +1630,7 @@ body {
     height: 26px;
   }
 }
-@media (max-width: 420px) {
+@media (max-width: 650px) {
   .video-player__full {
     width: 18px;
     height: 18px;

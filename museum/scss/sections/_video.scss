@@ -111,7 +111,7 @@
         width: 10.5vw;
       }
     }
-    @media (max-width: var.$bp-3) {
+    @media (max-width: 650px) {
       svg {
         width: 11.9vw;
       }
@@ -148,7 +148,7 @@
       flex-wrap: wrap;
       padding: 12px 30px;
     }
-    @media (max-width: var.$bp-3) {
+    @media (max-width: 650px) {
       padding: 16px 20px;
     }
 
@@ -183,7 +183,7 @@
     // }
     // @media (max-width: var.$bp-2) {
     // }
-    @media (max-width: var.$bp-3) {
+    @media (max-width: 650px) {
       width: 14px;
       height: 18px;
     }
@@ -221,7 +221,7 @@
         transform: translateY(-100%);
       }
     }
-    @media (max-width: var.$bp-3) {
+    @media (max-width: 650px) {
       height: 4px;
     }
 
@@ -239,7 +239,7 @@
       @media (max-width: var.$bp-2) {
         width: 63.28vw;
       }
-      @media (max-width: var.$bp-3) {
+      @media (max-width: 650px) {
         width: 47.61vw;
       }
     }
@@ -261,7 +261,7 @@
       }
       // @media (max-width: var.$bp-2) {
       // }
-      @media (max-width: var.$bp-3) {
+      @media (max-width: 650px) {
         width: 10px;
         height: 10px;
       }
@@ -277,7 +277,7 @@
     // }
     // @media (max-width: var.$bp-2) {
     // }
-    @media (max-width: var.$bp-3) {
+    @media (max-width: 650px) {
       width: 18px;
       height: 14px;
     }
@@ -297,7 +297,7 @@
     // }
     // @media (max-width: var.$bp-2) {
     // }
-    @media (max-width: var.$bp-3) {
+    @media (max-width: 650px) {
       width: 18px;
       height: 18px;
     }

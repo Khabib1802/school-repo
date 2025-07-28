@@ -3,6 +3,8 @@ const navList = document.querySelector('.nav__list');
 const welcomeBody = document.querySelector('.welcome__body');
 const welcomeSlider = document.querySelector('.welcome__slider');
 const navBottom = document.querySelector('.nav__bottom');
+const navItemLink = document.querySelector('.nav__item-link');
+
 
 
 
@@ -16,4 +18,3 @@ if (menuBurger) {
     navBottom.classList.toggle('open');
   });
 }
-
