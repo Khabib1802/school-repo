@@ -451,7 +451,13 @@
                 <li class="contacts__list-item">mail:<a href="mailto:info@louvre.fr"> info@louvre.fr</a></li>
               </ul>
             </div>
-            <img src="assets/img/contacts/map.webp" alt="map" class="contacts__map">
+            <picture class="contacts__map">
+              <source media="(max-width: 420px)" srcset="assets/img/contacts/map420.webp">
+              <source media="(max-width: 768px)" srcset="assets/img/contacts/map768.webp">
+              <source media="(max-width: 1024px)" srcset="assets/img/contacts/map1024.webp">
+              <source media="(min-width: 1025px)" srcset="assets/img/contacts/map.webp">
+              <img src="assets/img/contacts/map.webp" alt="map">
+            </picture>
           </div>
         </div>
       </section>
