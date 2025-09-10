@@ -86,74 +86,75 @@
       width: 100%;
       margin-top: 0;
     }
-    // @media (max-width: var.$bp-3) {
-    //   transform: scale(0.527);
-    //   margin: -165px -180px;
-    // }
   }
+}
 
-  &__before-container {
-    position: absolute;
-    // z-index: 1;
+.image-slider {
+  position: relative;
+  --position: 40%;
 
-    width: 61.111%;
+  //   &__container {
+  //   }
+
+  &__img {
+    display: block;
     height: 100%;
-    overflow: hidden;
+    object-fit: cover;
+    object-position: left;
   }
 
-  &__before {
-    // @media (max-width: var.$bp-cont) {
-    // }
-    // @media (max-width: var.$bp-1) {
-    // }
-    @media (max-width: var.$bp-2) {
-      width: calc(100vw - 40px);
-      object-fit: cover;
-    }
-    // @media (max-width: var.$bp-3) {
-    //   object-fit: contain;
-    //   width: auto;
-    // }
-  }
-
-  &__after {
-    // @media (max-width: var.$bp-cont) {
-    // }
-    // @media (max-width: var.$bp-1) {
-    // }
-    @media (max-width: var.$bp-2) {
-      width: calc(100vw - 40px);
-      object-fit: cover;
-    }
-    // @media (max-width: var.$bp-3) {
-    //   object-fit: contain;
-    //   width: auto;
-    // }
+  &__range {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
   }
 
   &__shutter {
     position: absolute;
     top: 0;
-    left: 61.111%;
-    z-index: 1;
-
+    left: var(--position);
     height: 100%;
+    pointer-events: none;
 
-    cursor: pointer;
-    transform: translateX(-50%);
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      translate: -50% 0;
+      display: block;
+      width: 5px;
+      height: calc(50% - 20px);
+      background-color: #fff;
+    }
 
-    // @media (max-width: var.$bp-cont) {
-    // }
-    // @media (max-width: var.$bp-1) {
-    // }
-    // @media (max-width: var.$bp-2) {
-    //   top: 0;
-
-    //   height: 100%;
-    // }
-    // @media (max-width: var.$bp-3) {
-    // }
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      translate: -50% 0;
+      display: block;
+      width: 5px;
+      height: calc(50% - 20px);
+      background-color: #fff;
+    }
   }
+
+  &__circle {
+    position: absolute;
+    top: 50%;
+    translate: -50% -50%;
+    width: 40px;
+    aspect-ratio: 1;
+    border: 5px solid #fff;
+    border-radius: 100vw;
+  }
+}
+.before-img {
+  position: absolute;
+  width: var(--position);
+}
+.after-img {
 }
 
 /* Explore section
